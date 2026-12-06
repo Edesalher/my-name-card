@@ -5,6 +5,9 @@
 # Environments
 .venv/
 
+# Cache
+__pycache__/
+
 # ----- JetBrains -----
 # User-specific stuff
 .idea/**/workspace.xml
